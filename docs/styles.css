@@ -204,3 +204,6 @@
 .citation-heading button:hover{background:#dedede}
 .related-work-panel{border-top-color:#cfcfcf}
 .citation-section pre,.citation-heading button{border-radius:0}
+
+
+.static-label{color:#f6b318}.dynamic-label{color:#90d692}.method-subtitles{display:grid;grid-template-columns:1fr 1.5fr;gap:28px;text-align:center;color:var(--muted);font-size:15px;line-height:1.5;margin:0 0 24px}.method-subtitles p{margin:0}.method-subtitles p+p{border-left:1px solid #ddd;padding-left:28px}@media(max-width:640px){.method-subtitles{gap:14px;font-size:13px}.method-subtitles p+p{padding-left:14px}}
